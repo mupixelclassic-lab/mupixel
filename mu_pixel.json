@@ -6,12 +6,6 @@
       "port": 7770,
       "httpPort": 8082,
       "isTestServer": true
-    },
-    {
-      "name": "Test",
-      "ip": "192.168.0.217",
-      "port": 7770,
-      "httpPort": 8082
     }
   ]
 }
