@@ -6,7 +6,7 @@
         {
           "name": "Midgar-1",
           "main": true,
-          "ip": "localhost",
+          "ip": "83.168.122.130",
           "port": 7770,
           "httpPort": 8082,
           "isTestServer": true,
@@ -15,7 +15,7 @@
         {
           "name": "Midgar-2",
           "main": false,
-          "ip": "localhost",
+          "ip": "83.168.122.130",
           "port": 7780,
           "httpPort": 8092,
           "isTestServer": true
