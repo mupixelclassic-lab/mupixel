@@ -1,0 +1,26 @@
+{
+  "realms": [
+    {
+      "name": "Midgar",
+      "servers": [
+        {
+          "name": "Midgar",
+          "main": true,
+          "ip": "83.168.122.130",
+          "port": 7770,
+          "httpPort": 8082,
+          "isTestServer": true,
+          "webHost": "mupixel.83-168-122-130.sslip.io"
+        },
+        {
+          "name": "Midgar 2",
+          "main": false,
+          "ip": "83.168.122.130",
+          "port": 7780,
+          "httpPort": 8092,
+          "isTestServer": true
+        }
+      ]
+    }
+  ]
+}
