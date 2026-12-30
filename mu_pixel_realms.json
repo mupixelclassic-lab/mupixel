@@ -4,18 +4,18 @@
       "name": "Midgar",
       "servers": [
         {
-          "name": "Midgar",
+          "name": "Midgar-1",
           "main": true,
-          "ip": "83.168.122.130",
+          "ip": "localhost",
           "port": 7770,
           "httpPort": 8082,
           "isTestServer": true,
           "webHost": "mupixel.83-168-122-130.sslip.io"
         },
         {
-          "name": "Midgar 2",
+          "name": "Midgar-2",
           "main": false,
-          "ip": "83.168.122.130",
+          "ip": "localhost",
           "port": 7780,
           "httpPort": 8092,
           "isTestServer": true
