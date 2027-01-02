@@ -20,7 +20,7 @@
         {
           "name": "Localhost-1",
           "main": true,
-          "ip": "Localhost",
+          "ip": "10.0.2.2",
           "port": 7770,
           "httpPort": 8082,
           "isTestServer": true,
